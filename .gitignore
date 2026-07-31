@@ -1,0 +1,13 @@
+cat <<EOF > .gitignore
+# Ignore the entire heavy terraform cache directory
+.terraform/
+**/.terraform/*
+
+# Ignore state files
+*.tfstate
+*.tfstate.*
+
+# Ignore logs
+*.log
+EOF
+
